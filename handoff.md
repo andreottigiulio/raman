@@ -5,8 +5,8 @@
 - Data: 2026-12-03
 - Versione: 1.0.0
 - Repository: https://github.com/andreottigiulio/raman
-- Release: v1.0.0 (in preparazione al momento del commit)
-- Stato: funzionante su Windows client; GUI e CLI operative; release con launcher autonomo.
+- Release: v1.0.0 pubblicata — https://github.com/andreottigiulio/raman/releases/tag/v1.0.0
+- Stato: funzionante su Windows client; GUI e CLI operative; release pubblicata con launcher autonomo.
 
 ## Obiettivo
 
@@ -54,6 +54,7 @@ Configurare RemoteApp su Windows per una o più applicazioni e generare i file `
 - Guardia admin sulle azioni `EnableRdp`/`OpenFirewall`: OK.
 - Dialog "Salva con nome" (`SaveFileDialog`): sintassi e avvio GUI OK; interazione manuale non automatizzata.
 - `Raman.cmd`: estrazione in `%LOCALAPPDATA%\Raman`, contenuti identici agli originali e avvio GUI verificati.
+- Creazione repo, push e release via API REST (token nel Credential Manager): OK; asset caricati con HTTP 201.
 
 ## Problemi noti
 
@@ -76,7 +77,7 @@ Configurare RemoteApp su Windows per una o più applicazioni e generare i file `
 
 - Creati `README.md` e `handoff.md`.
 - Aggiunto `Raman.cmd` autonomo con estrazione in `%LOCALAPPDATA%\Raman`.
-- Pubblicati repository e release con gli script.
+- Pubblicati repository e release v1.0.0 con asset `Raman.cmd`, `Gui-RemoteApp.ps1`, `Setup-RemoteApp.ps1`.
 
 ### 2026-12-02
 
